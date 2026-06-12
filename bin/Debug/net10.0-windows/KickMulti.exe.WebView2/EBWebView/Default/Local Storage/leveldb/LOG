@@ -1,0 +1,8 @@
+2026/06/11-18:37:34.701 6b0 Reusing MANIFEST C:\Users\Administrator\source\repos\KickMulti\KickMulti\bin\Debug\net10.0-windows\KickMulti.exe.WebView2\EBWebView\Default\Local Storage\leveldb/MANIFEST-000001
+2026/06/11-18:37:34.718 6b0 Recovering log #4
+2026/06/11-18:37:34.718 6b0 Level-0 table #7: started
+2026/06/11-18:37:34.744 6b0 Level-0 table #7: 10844 bytes OK
+2026/06/11-18:37:34.745 6b0 Recovering log #7
+2026/06/11-18:37:34.749 6b0 Reusing old log C:\Users\Administrator\source\repos\KickMulti\KickMulti\bin\Debug\net10.0-windows\KickMulti.exe.WebView2\EBWebView\Default\Local Storage\leveldb/000007.log 
+2026/06/11-18:37:34.760 6b0 Delete type=0 #4
+2026/06/11-18:37:34.760 6b0 Delete type=2 #8

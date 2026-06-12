@@ -1,0 +1,78 @@
+﻿<Window x:Class="KickMulti.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:wv2="clr-namespace:Microsoft.Web.WebView2.Wpf;assembly=Microsoft.Web.WebView2.Wpf"
+        mc:Ignorable="d"
+        Title="KickMulti"
+        Height="900"
+        Width="1600"
+        Background="#0B0E11">
+
+    <Grid Margin="5">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="70"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+
+        <Grid Grid.ColumnSpan="4">
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+
+            <StackPanel Orientation="Vertical"
+                VerticalAlignment="Center"
+                Margin="10,0,0,0">
+
+                <TextBlock x:Name="TxtUsuario"
+           Foreground="White"
+           FontSize="20"
+           FontWeight="Bold"
+           Text="Usuário"/>
+
+                <TextBlock x:Name="TxtInfo"
+           Foreground="#C0C0C0"
+           FontSize="14"
+           Text="Informações"/>
+
+            </StackPanel>
+
+            <Button x:Name="BtnAdmin"
+            Grid.Column="1"
+            Content="⚙ Administração"
+            Width="150"
+            Height="35"
+            Margin="0,5,10,5"
+            Click="BtnAdmin_Click"/>
+
+        </Grid>
+
+        <GroupBox Grid.Row="1" Grid.Column="0" Header="LISTA A" Margin="3">
+            <wv2:WebView2 x:Name="Browser1"/>
+        </GroupBox>
+
+        <GroupBox Grid.Row="1" Grid.Column="1" Header="LISTA B" Margin="3">
+            <wv2:WebView2 x:Name="Browser2"/>
+        </GroupBox>
+
+        <GroupBox Grid.Row="1" Grid.Column="2" Header="LISTA C" Margin="3">
+            <wv2:WebView2 x:Name="Browser3"/>
+        </GroupBox>
+
+        <GroupBox Grid.Row="1" Grid.Column="3" Header="LISTA D" Margin="3">
+            <wv2:WebView2 x:Name="Browser4"/>
+        </GroupBox>
+
+    </Grid>
+</Window>
