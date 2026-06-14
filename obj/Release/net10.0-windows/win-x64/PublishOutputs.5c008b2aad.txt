@@ -1,8 +1,8 @@
-C:\Users\Administrator\source\repos\KickMulti\KickMulti\bin\Release\net10.0-windows\win-x64\publish\KickMulti.exe
+C:\Users\Administrator\source\repos\KickMulti\KickMulti\bin\Release\net10.0-windows\win-x64\publish\ScopeLIVE.exe
 C:\Users\Administrator\source\repos\KickMulti\KickMulti\bin\Release\net10.0-windows\win-x64\publish\runtimes\win-x64\native\WebView2Loader.dll
-C:\Users\Administrator\source\repos\KickMulti\KickMulti\bin\Release\net10.0-windows\win-x64\publish\KickMulti.dll
-C:\Users\Administrator\source\repos\KickMulti\KickMulti\bin\Release\net10.0-windows\win-x64\publish\KickMulti.runtimeconfig.json
-C:\Users\Administrator\source\repos\KickMulti\KickMulti\bin\Release\net10.0-windows\win-x64\publish\KickMulti.pdb
+C:\Users\Administrator\source\repos\KickMulti\KickMulti\bin\Release\net10.0-windows\win-x64\publish\ScopeLIVE.dll
+C:\Users\Administrator\source\repos\KickMulti\KickMulti\bin\Release\net10.0-windows\win-x64\publish\ScopeLIVE.runtimeconfig.json
+C:\Users\Administrator\source\repos\KickMulti\KickMulti\bin\Release\net10.0-windows\win-x64\publish\ScopeLIVE.pdb
 C:\Users\Administrator\source\repos\KickMulti\KickMulti\bin\Release\net10.0-windows\win-x64\publish\Microsoft.CSharp.dll
 C:\Users\Administrator\source\repos\KickMulti\KickMulti\bin\Release\net10.0-windows\win-x64\publish\Microsoft.VisualBasic.Core.dll
 C:\Users\Administrator\source\repos\KickMulti\KickMulti\bin\Release\net10.0-windows\win-x64\publish\Microsoft.VisualBasic.dll
@@ -427,4 +427,4 @@ C:\Users\Administrator\source\repos\KickMulti\KickMulti\bin\Release\net10.0-wind
 C:\Users\Administrator\source\repos\KickMulti\KickMulti\bin\Release\net10.0-windows\win-x64\publish\Microsoft.Web.WebView2.Core.xml
 C:\Users\Administrator\source\repos\KickMulti\KickMulti\bin\Release\net10.0-windows\win-x64\publish\Microsoft.Web.WebView2.WinForms.xml
 C:\Users\Administrator\source\repos\KickMulti\KickMulti\bin\Release\net10.0-windows\win-x64\publish\Microsoft.Web.WebView2.Wpf.xml
-C:\Users\Administrator\source\repos\KickMulti\KickMulti\bin\Release\net10.0-windows\win-x64\publish\KickMulti.deps.json
+C:\Users\Administrator\source\repos\KickMulti\KickMulti\bin\Release\net10.0-windows\win-x64\publish\ScopeLIVE.deps.json

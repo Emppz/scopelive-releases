@@ -535,3 +535,4 @@ C:\Users\Administrator\source\repos\KickMulti\KickMulti\obj\Release\net10.0-wind
 C:\Users\Administrator\source\repos\KickMulti\KickMulti\obj\Release\net10.0-windows\win-x64\KickMulti.genruntimeconfig.cache
 C:\Users\Administrator\source\repos\KickMulti\KickMulti\obj\Release\net10.0-windows\win-x64\ref\KickMulti.dll
 C:\Users\Administrator\source\repos\KickMulti\KickMulti\bin\Release\net10.0-windows\win-x64\Velopack.dll
+C:\Users\Administrator\source\repos\KickMulti\KickMulti\obj\Release\net10.0-windows\win-x64\KickMulti.sourcelink.json

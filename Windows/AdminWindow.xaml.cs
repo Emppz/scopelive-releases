@@ -33,16 +33,14 @@ namespace KickMulti.Windows
             {
                 using var db = new AppDbContext();
 
-                var lista =
-                    db.Schedules.ToList();
+                var lista = db.Schedules.ToList();
 
                 lista = lista
                     .OrderBy(x => x.ScheduleDate)
                     .ThenBy(x => x.StartTime)
                     .ToList();
 
-                ScheduleGrid.ItemsSource =
-                    lista;
+                ScheduleGrid.ItemsSource = lista;
             }
             catch (Exception ex)
             {
@@ -99,21 +97,19 @@ namespace KickMulti.Windows
                     return;
                 }
 
-                using var db =
-                    new AppDbContext();
+                using var db = new AppDbContext();
 
-                var item =
-                    new ScheduleEntry
-                    {
-                        SlotId = slotId,
-                        ChannelUrl = url,
-                        BackupChannelUrl = backupUrl,
-                        ScheduleDate = DateTime.SpecifyKind(
-                            ScheduleDate.SelectedDate.Value,
-                            DateTimeKind.Utc),
-                        StartTime = startTime,
-                        EndTime = endTime
-                    };
+                var item = new ScheduleEntry
+                {
+                    SlotId = slotId,
+                    ChannelUrl = url,
+                    BackupChannelUrl = backupUrl,
+                    ScheduleDate = DateTime.SpecifyKind(
+                        ScheduleDate.SelectedDate.Value,
+                        DateTimeKind.Utc),
+                    StartTime = startTime,
+                    EndTime = endTime
+                };
 
                 db.Schedules.Add(item);
 
@@ -151,8 +147,7 @@ namespace KickMulti.Windows
                 var item =
                     (ScheduleEntry)ScheduleGrid.SelectedItem;
 
-                using var db =
-                    new AppDbContext();
+                using var db = new AppDbContext();
 
                 var registro =
                     db.Schedules.Find(item.Id);
@@ -160,7 +155,6 @@ namespace KickMulti.Windows
                 if (registro != null)
                 {
                     db.Schedules.Remove(registro);
-
                     db.SaveChanges();
                 }
 

@@ -12,8 +12,8 @@ namespace KickMulti
     public partial class MainWindow : Window
     {
         private DispatcherTimer _timer;
-
         private int _minutosAssistidos = 0;
+        private bool _mutado = false;
 
         private readonly Dictionary<int, string> _urlAtual =
             new()
@@ -99,6 +99,33 @@ namespace KickMulti
             VerificarProgramacoes();
         }
 
+        private async void BtnMute_Click(
+            object sender,
+            RoutedEventArgs e)
+        {
+            _mutado = !_mutado;
+
+            string js = _mutado
+                ? "document.querySelectorAll('video, audio').forEach(v => { v.volume = 0; });"
+                : "document.querySelectorAll('video, audio').forEach(v => { v.volume = 1; });";
+
+            if (Browser1.CoreWebView2 != null)
+                try { await Browser1.CoreWebView2.ExecuteScriptAsync(js); } catch { }
+
+            if (Browser2.CoreWebView2 != null)
+                try { await Browser2.CoreWebView2.ExecuteScriptAsync(js); } catch { }
+
+            if (Browser3.CoreWebView2 != null)
+                try { await Browser3.CoreWebView2.ExecuteScriptAsync(js); } catch { }
+
+            if (Browser4.CoreWebView2 != null)
+                try { await Browser4.CoreWebView2.ExecuteScriptAsync(js); } catch { }
+
+            BtnMute.Content = _mutado
+                ? "🔊 Desmutar App"
+                : "🔇 Mutar App";
+        }
+
         private void Timer_Tick(
             object? sender,
             EventArgs e)
@@ -177,7 +204,7 @@ namespace KickMulti
             }
         }
 
-        private void CarregarSlot(int slot, string url)
+        private async void CarregarSlot(int slot, string url)
         {
             var destino = string.IsNullOrWhiteSpace(url)
                 ? "about:blank"
@@ -187,15 +214,67 @@ namespace KickMulti
             {
                 case 1:
                     Browser1.Source = new Uri(destino);
+                    if (destino != "about:blank")
+                    {
+                        Browser1.NavigationCompleted += async (s, e) =>
+                        {
+                            await System.Threading.Tasks.Task.Delay(3000);
+                            try
+                            {
+                                await Browser1.CoreWebView2.ExecuteScriptAsync(
+                                "document.querySelectorAll('video, audio').forEach(v => { v.volume = 1; v.muted = false; });");
+                            }
+                            catch { }
+                        };
+                    }
                     break;
                 case 2:
                     Browser2.Source = new Uri(destino);
+                    if (destino != "about:blank")
+                    {
+                        Browser2.NavigationCompleted += async (s, e) =>
+                        {
+                            await System.Threading.Tasks.Task.Delay(3000);
+                            try
+                            {
+                                await Browser2.CoreWebView2.ExecuteScriptAsync(
+                                "document.querySelectorAll('video, audio').forEach(v => { v.volume = 1; v.muted = false; });");
+                            }
+                            catch { }
+                        };
+                    }
                     break;
                 case 3:
                     Browser3.Source = new Uri(destino);
+                    if (destino != "about:blank")
+                    {
+                        Browser3.NavigationCompleted += async (s, e) =>
+                        {
+                            await System.Threading.Tasks.Task.Delay(3000);
+                            try
+                            {
+                                await Browser3.CoreWebView2.ExecuteScriptAsync(
+                                "document.querySelectorAll('video, audio').forEach(v => { v.volume = 1; v.muted = false; });");
+                            }
+                            catch { }
+                        };
+                    }
                     break;
                 case 4:
                     Browser4.Source = new Uri(destino);
+                    if (destino != "about:blank")
+                    {
+                        Browser4.NavigationCompleted += async (s, e) =>
+                        {
+                            await System.Threading.Tasks.Task.Delay(3000);
+                            try
+                            {
+                                await Browser4.CoreWebView2.ExecuteScriptAsync(
+                                "document.querySelectorAll('video, audio').forEach(v => { v.volume = 1; v.muted = false; });");
+                            }
+                            catch { }
+                        };
+                    }
                     break;
             }
         }

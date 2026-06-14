@@ -59,7 +59,7 @@ namespace KickMulti.Windows {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/KickMulti;component/windows/usermanagementwindow.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/ScopeLIVE;component/windows/usermanagementwindow.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\..\..\Windows\UserManagementWindow.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);

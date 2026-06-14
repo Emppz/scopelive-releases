@@ -115,7 +115,7 @@ namespace KickMulti.Windows {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/KickMulti;component/windows/adminwindow.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/ScopeLIVE;component/windows/adminwindow.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\..\..\Windows\AdminWindow.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);

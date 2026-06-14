@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "x5DLflV2KAI=",
+  "dgSpecHash": "BQ78u+AWMnY=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Administrator\\source\\repos\\KickMulti\\KickMulti\\KickMulti.csproj",
+  "projectFilePath": "C:\\Users\\Administrator\\source\\repos\\KickMulti\\KickMulti\\ScopeLIVE.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Administrator\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",
     "C:\\Users\\Administrator\\.nuget\\packages\\microsoft.build.framework\\18.0.2\\microsoft.build.framework.18.0.2.nupkg.sha512",
@@ -47,7 +47,10 @@
     "C:\\Users\\Administrator\\.nuget\\packages\\system.composition.hosting\\9.0.0\\system.composition.hosting.9.0.0.nupkg.sha512",
     "C:\\Users\\Administrator\\.nuget\\packages\\system.composition.runtime\\9.0.0\\system.composition.runtime.9.0.0.nupkg.sha512",
     "C:\\Users\\Administrator\\.nuget\\packages\\system.composition.typedparts\\9.0.0\\system.composition.typedparts.9.0.0.nupkg.sha512",
-    "C:\\Users\\Administrator\\.nuget\\packages\\velopack\\1.2.0\\velopack.1.2.0.nupkg.sha512"
+    "C:\\Users\\Administrator\\.nuget\\packages\\velopack\\1.2.0\\velopack.1.2.0.nupkg.sha512",
+    "C:\\Users\\Administrator\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x64\\10.0.9\\microsoft.netcore.app.runtime.win-x64.10.0.9.nupkg.sha512",
+    "C:\\Users\\Administrator\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x64\\10.0.9\\microsoft.windowsdesktop.app.runtime.win-x64.10.0.9.nupkg.sha512",
+    "C:\\Users\\Administrator\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x64\\10.0.9\\microsoft.aspnetcore.app.runtime.win-x64.10.0.9.nupkg.sha512"
   ],
   "logs": []
 }
